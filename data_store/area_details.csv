@@ -1,0 +1,101 @@
+Area_No,Area_Name,Zone_Name,Inspector_Name,Supervisor_Name
+A001,Bridgefront,Riverside,Alice Johnson,Daniel Carter
+A002,Riverbend Park,Riverside,Alice Johnson,Daniel Carter
+A003,East Pier,Riverside,Maria Espinoza,Daniel Carter
+A004,Marina Bay,Riverside,Liam Turner,Daniel Carter
+A005,Fisherman’s Wharf,Riverside,Sarah Blanchard,Daniel Carter
+A006,Brookside Trail,Riverside,Priya Kapoor,Daniel Carter
+A007,Riverside Gardens,Riverside,James Holloway,Daniel Carter
+A008,Old Town Square,Old Town,John Matthews,Daniel Carter
+A009,Old Town Market,Old Town,John Matthews,Daniel Carter
+A010,Heritage Park,Old Town,Oliver Sanders,Daniel Carter
+A011,Artisan Alley,Old Town,Benjamin Scott,Daniel Carter
+A012,St. Mary’s Cathedral,Old Town,Victoria Hughes,Daniel Carter
+A013,Riverwalk Promenade,Old Town,Ethan Michaels,Daniel Carter
+A014,Clocktower Street,Old Town,Ava Desai,Daniel Carter
+A015,Cobblestone Lane,Old Town,Emma Williams,Daniel Carter
+A016,Lantern Street,Old Town,Emma Williams,Daniel Carter
+A017,Blacksmith’s Yard,Old Town,Oliver Sanders,Daniel Carter
+A018,Guild Hall Court,Old Town,Ethan Stewart,Daniel Carter
+A019,Vintage Row,Old Town,Andrew Mitchell,Daniel Carter
+A020,Bell Tower Plaza,Old Town,Sophia Grant,Daniel Carter
+A021,Market Gate,Old Town,Henry Walker,Daniel Carter
+A022,Founders’ Walk,Old Town,Kevin Brooks,Daniel Carter
+A023,City Plaza,Midtown,Matthew Clarke,Sophie Patel
+A024,Liberty Street,Midtown,Chloe Bennett,Sophie Patel
+A025,Museum Row,Midtown,Samuel Lewis,Sophie Patel
+A026,Maple Avenue,Midtown,Lucas Mitchell,Sophie Patel
+A027,Civic Center,Midtown,Isabella Price,Sophie Patel
+A028,Central Park,Midtown,Jack Reynolds,Sophie Patel
+A029,Grand Avenue,Midtown,Matthew Clarke,Sophie Patel
+A030,Eastwood District,Midtown,Chloe Bennett,Sophie Patel
+A031,Meadow Park,Greenfields,William Scott,Sophie Patel
+A032,Greenfield West,Greenfields,Olivia Jenkins,Sophie Patel
+A033,Greenfield East,Greenfields,Olivia Jenkins,Sophie Patel
+A034,Village Center,Greenfields,Laura Cooper,Sophie Patel
+A035,Riverside Meadows,Greenfields,Michael Baker,Sophie Patel
+A036,Old Mill Trail,Greenfields,Emma Collins,Sophie Patel
+A037,Maple Grove,Greenfields,Ethan Price,Sophie Patel
+A038,Willow Creek,Greenfields,Chloe Brooks,Sophie Patel
+A039,Sports Ground,Greenfields,Noah Kelly,Sophie Patel
+A040,Farmers’ Market,Greenfields,Mia Campbell,Sophie Patel
+A041,Orchard Lane,Greenfields,William Scott,Sophie Patel
+A042,Sunflower Meadow,Greenfields,Laura Cooper,Sophie Patel
+A043,Countryside View,Greenfields,Daniel Harris,Sophie Patel
+A044,Power Station South,South Industrial,James Robinson,Rachel Kim
+A045,Cargo Handling Yard,South Industrial,Sarah Peterson,Rachel Kim
+A046,Oil Storage Facility,South Industrial,David Adams,Rachel Kim
+A047,Port Entry Gate,South Industrial,Laura Hughes,Rachel Kim
+A048,Port Security Dock,South Industrial,Laura Hughes,Rachel Kim
+A049,Tools Manufacturing,South Industrial,Emily Cooper,Rachel Kim
+A050,Production Line A,South Industrial,Ryan Murphy,Rachel Kim
+A051,Production Line B,South Industrial,Ryan Murphy,Rachel Kim
+A052,Forklift Yard,South Industrial,Joseph Clark,Rachel Kim
+A053,Stormwater Plant,South Industrial,Mia Edwards,Rachel Kim
+A054,Container Repair Unit,South Industrial,Alexander Turner,Rachel Kim
+A055,Logistics Office,South Industrial,Grace Wilson,Rachel Kim
+A056,Scrap Metal Yard,South Industrial,Joshua Collins,Rachel Kim
+A057,Recycling Plant,South Industrial,Natalie Thompson,Rachel Kim
+A058,Distribution Depot,South Industrial,Dylan Scott,Rachel Kim
+A059,Heavy Machinery Bay,South Industrial,Anna Richardson,Rachel Kim
+A060,Freight Assembly Point,South Industrial,Justin Reed,Rachel Kim
+A061,Chemical Processing Area,South Industrial,David Adams,Rachel Kim
+A062,Maintenance Workshop,South Industrial,Mia Edwards,Rachel Kim
+A063,Warehouse District,North Industrial,Rohit Sharma,Michael O’Neill
+A064,Steelworks Plant,North Industrial,Rebecca Lee,Michael O’Neill
+A065,Freight Yard,North Industrial,Thomas Walker,Michael O’Neill
+A066,Container Terminal,North Industrial,Natalie Gonzalez,Michael O’Neill
+A067,Machinery Row,North Industrial,George Campbell,Michael O’Neill
+A068,Timber Depot,North Industrial,Amelia Carter,Michael O’Neill
+A069,Power Station North,North Industrial,Jack Dawson,Michael O’Neill
+A070,Gas Refinery Yard,North Industrial,Lily Evans,Michael O’Neill
+A071,Cement Yard,North Industrial,Henry Collins,Michael O’Neill
+A072,Foundry Lane,North Industrial,Ella Richardson,Michael O’Neill
+A073,Logistics Hub 1,North Industrial,Samuel Bailey,Michael O’Neill
+A074,Logistics Hub 2,North Industrial,Samuel Bailey,Michael O’Neill
+A075,Industrial Park A,North Industrial,Ava Morgan,Michael O’Neill
+A076,Industrial Park B,North Industrial,Ava Morgan,Michael O’Neill
+A077,Heavy Equipment Zone,North Industrial,Benjamin Murphy,Michael O’Neill
+A078,Loading Dock A,North Industrial,Charlotte King,Michael O’Neill
+A079,Loading Dock B,North Industrial,Charlotte King,Michael O’Neill
+A080,Packaging Plant,North Industrial,Leo Miller,Michael O’Neill
+A081,Engineering Works,North Industrial,Mia Anderson,Michael O’Neill
+A082,Bulk Storage Yard,North Industrial,James Parker,Michael O’Neill
+A083,Assembly Hangar,North Industrial,James Parker,Michael O’Neill
+A084,Railview,Eastbank,Neha Verma,Thomas Hughes
+A085,Market Square,Eastbank,Sophie Bell,Thomas Hughes
+A086,East Garden,Eastbank,Mason Murphy,Thomas Hughes
+A087,Mill Creek,Eastbank,Hannah Cox,Thomas Hughes
+A088,Station Road,Eastbank,Daniel Foster,Thomas Hughes
+A089,Parkside Boulevard,Eastbank,Grace Morgan,Thomas Hughes
+A090,Oakwood District,Eastbank,Oliver Hughes,Thomas Hughes
+A091,Pinecrest Park,Eastbank,Mia West,Thomas Hughes
+A092,Riverwalk Plaza,Eastbank,Liam Lewis,Thomas Hughes
+A093,Maplewood Gardens,Eastbank,Charlotte Evans,Thomas Hughes
+A094,Willowbend,Eastbank,Noah Clark,Thomas Hughes
+A095,Crestview Avenue,Eastbank,Amelia Wright,Thomas Hughes
+A096,Lakeside Court,Eastbank,Leo Thompson,Thomas Hughes
+A097,Cedar Park,Eastbank,Arjun Mehta,Thomas Hughes
+A098,Birchwood Path,Eastbank,Liam Lewis,Thomas Hughes
+A099,Riverpoint Terrace,Eastbank,Neha Verma,Thomas Hughes
+A100,Eastbank Docks,Eastbank,Sophie Bell,Thomas Hughes

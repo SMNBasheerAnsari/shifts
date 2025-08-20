@@ -1,0 +1,81 @@
+Date,Zone_Name,Area_Name,Inspector_ID,Inspector_Name,Supervisor_Name,Status
+8/21/2025,Riverside,Bridgefront,I003,Liam Turner,Daniel Carter,On Duty
+8/21/2025,Riverside,Riverbend Park,I006,James Holloway,Daniel Carter,On Duty
+8/21/2025,Riverside,East Pier,I005,Priya Kapoor,Daniel Carter,On Duty
+8/21/2025,Riverside,Marina Bay,I002,Maria Espinoza,Daniel Carter,On Duty
+8/21/2025,Riverside,Fisherman’s Wharf,I001,Alice Johnson,Daniel Carter,On Duty
+8/21/2025,Riverside,Brookside Trail,I004,Sarah Blanchard,Daniel Carter,On Duty
+8/21/2025,Old Town,Old Town Square,I016,Sophia Grant,Daniel Carter,On Duty
+8/21/2025,Old Town,Old Town Market,I015,Andrew Mitchell,Daniel Carter,On Duty
+8/21/2025,Old Town,Heritage Park,I013,Emma Williams,Daniel Carter,On Duty
+8/21/2025,Old Town,Artisan Alley,I009,Benjamin Scott,Daniel Carter,On Duty
+8/21/2025,Old Town,St. Mary’s Cathedral,I018,Kevin Brooks,Daniel Carter,On Duty
+8/21/2025,Old Town,Riverwalk Promenade,I011,Ethan Michaels,Daniel Carter,On Duty
+8/21/2025,Old Town,Clocktower Street,I012,Ava Desai,Daniel Carter,On Duty
+8/21/2025,Old Town,Cobblestone Lane,I010,Victoria Hughes,Daniel Carter,On Duty
+8/21/2025,Old Town,Lantern Street,I008,Oliver Sanders,Daniel Carter,On Duty
+8/21/2025,Old Town,Blacksmith’s Yard,I007,John Matthews,Daniel Carter,On Duty
+8/21/2025,Old Town,Guild Hall Court,I014,Ethan Stewart,Daniel Carter,On Duty
+8/21/2025,Old Town,Vintage Row,I017,Henry Walker,Daniel Carter,On Duty
+8/21/2025,Midtown,City Plaza,I024,Jack Reynolds,Sophie Patel,On Duty
+8/21/2025,Midtown,Liberty Street,I021,Samuel Lewis,Sophie Patel,On Duty
+8/21/2025,Midtown,Museum Row,I020,Chloe Bennett,Sophie Patel,On Duty
+8/21/2025,Midtown,Maple Avenue,I022,Lucas Mitchell,Sophie Patel,On Duty
+8/21/2025,Midtown,Civic Center,I019,Matthew Clarke,Sophie Patel,On Duty
+8/21/2025,Midtown,Central Park,I023,Isabella Price,Sophie Patel,On Duty
+8/21/2025,Greenfields,Meadow Park,I025,William Scott,Sophie Patel,On Duty
+8/21/2025,Greenfields,Greenfield West,I028,Michael Baker,Sophie Patel,On Duty
+8/21/2025,Greenfields,Greenfield East,I027,Laura Cooper,Sophie Patel,On Duty
+8/21/2025,Greenfields,Village Center,I032,Noah Kelly,Sophie Patel,On Duty
+8/21/2025,Greenfields,Riverside Meadows,I031,Chloe Brooks,Sophie Patel,On Duty
+8/21/2025,Greenfields,Old Mill Trail,I034,Daniel Harris,Sophie Patel,On Duty
+8/21/2025,Greenfields,Maple Grove,I026,Olivia Jenkins,Sophie Patel,On Duty
+8/21/2025,Greenfields,Willow Creek,I033,Mia Campbell,Sophie Patel,On Duty
+8/21/2025,Greenfields,Sports Ground,I030,Ethan Price,Sophie Patel,On Duty
+8/21/2025,Greenfields,Farmers’ Market,I029,Emma Collins,Sophie Patel,On Duty
+8/21/2025,South Industrial,Power Station South,I038,Laura Hughes,Rachel Kim,On Duty
+8/21/2025,South Industrial,Cargo Handling Yard,I039,Emily Cooper,Rachel Kim,On Duty
+8/21/2025,South Industrial,Oil Storage Facility,I048,Anna Richardson,Rachel Kim,On Duty
+8/21/2025,South Industrial,Port Entry Gate,I037,David Adams,Rachel Kim,On Duty
+8/21/2025,South Industrial,Port Security Dock,I040,Ryan Murphy,Rachel Kim,On Duty
+8/21/2025,South Industrial,Tools Manufacturing,I041,Joseph Clark,Rachel Kim,On Duty
+8/21/2025,South Industrial,Production Line A,I036,Sarah Peterson,Rachel Kim,On Duty
+8/21/2025,South Industrial,Production Line B,I042,Mia Edwards,Rachel Kim,On Duty
+8/21/2025,South Industrial,Forklift Yard,I035,James Robinson,Rachel Kim,On Duty
+8/21/2025,South Industrial,Stormwater Plant,I046,Natalie Thompson,Rachel Kim,On Duty
+8/21/2025,South Industrial,Container Repair Unit,I045,Joshua Collins,Rachel Kim,On Duty
+8/21/2025,South Industrial,Logistics Office,I047,Dylan Scott,Rachel Kim,On Duty
+8/21/2025,South Industrial,Scrap Metal Yard,I044,Grace Wilson,Rachel Kim,On Duty
+8/21/2025,South Industrial,Recycling Plant,I043,Alexander Turner,Rachel Kim,On Duty
+8/21/2025,South Industrial,Distribution Depot,I049,Justin Reed,Rachel Kim,On Duty
+8/21/2025,North Industrial,Warehouse District,I054,George Campbell,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Steelworks Plant,I066,James Parker,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Freight Yard,I061,Ava Morgan,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Container Terminal,I059,Ella Richardson,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Machinery Row,I050,Rohit Sharma,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Timber Depot,I056,Jack Dawson,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Power Station North,I060,Samuel Bailey,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Gas Refinery Yard,I051,Rebecca Lee,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Cement Yard,I062,Benjamin Murphy,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Foundry Lane,I063,Charlotte King,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Logistics Hub 1,I053,Natalie Gonzalez,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Logistics Hub 2,I052,Thomas Walker,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Industrial Park A,I055,Amelia Carter,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Industrial Park B,I057,Lily Evans,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Heavy Equipment Zone,I065,Mia Anderson,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Loading Dock A,I064,Leo Miller,Michael O’Neill,On Duty
+8/21/2025,North Industrial,Loading Dock B,I058,Henry Collins,Michael O’Neill,On Duty
+8/21/2025,Eastbank,Railview,I075,Liam Lewis,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Market Square,I070,Hannah Cox,Thomas Hughes,On Duty
+8/21/2025,Eastbank,East Garden,I071,Daniel Foster,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Mill Creek,I079,Leo Thompson,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Station Road,I072,Grace Morgan,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Parkside Boulevard,I077,Noah Clark,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Oakwood District,I074,Mia West,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Pinecrest Park,I078,Amelia Wright,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Riverwalk Plaza,I068,Sophie Bell,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Maplewood Gardens,I069,Mason Murphy,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Willowbend,I080,Arjun Mehta,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Crestview Avenue,I076,Charlotte Evans,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Lakeside Court,I073,Oliver Hughes,Thomas Hughes,On Duty
+8/21/2025,Eastbank,Cedar Park,I067,Neha Verma,Thomas Hughes,On Duty

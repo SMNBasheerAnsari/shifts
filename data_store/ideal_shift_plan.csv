@@ -1,0 +1,81 @@
+Inspector_ID,Inspector_Name,Area_Name,Zone_Name,Supervisor_Name,Status
+I001,Alice Johnson,Bridgefront: Riverbend Park,Riverside,Daniel Carter,on duty 
+I002,Maria Espinoza,East Pier,Riverside,Daniel Carter,on duty 
+I003,Liam Turner,Marina Bay,Riverside,Daniel Carter,on duty 
+I004,Sarah Blanchard,Fisherman’s Wharf,Riverside,Daniel Carter,on duty 
+I005,Priya Kapoor,Brookside Trail,Riverside,Daniel Carter,on duty 
+I006,James Holloway,Riverside Gardens,Riverside,Daniel Carter,on duty 
+I007,John Matthews,Old Town Square; Old Town Market,Old Town,Daniel Carter,on duty 
+I008,Oliver Sanders,Heritage Park; Blacksmith’s Yard,Old Town,Daniel Carter,on duty 
+I009,Benjamin Scott,Artisan Alley,Old Town,Daniel Carter,on duty 
+I010,Victoria Hughes,St. Mary’s Cathedral,Old Town,Daniel Carter,on duty 
+I011,Ethan Michaels,Riverwalk Promenade,Old Town,Daniel Carter,on duty 
+I012,Ava Desai,Clocktower Street,Old Town,Daniel Carter,on duty 
+I013,Emma Williams,Cobblestone Lane; Lantern Street,Old Town,Daniel Carter,on duty 
+I014,Ethan Stewart,Guild Hall Court,Old Town,Daniel Carter,on duty 
+I015,Andrew Mitchell,Vintage Row,Old Town,Daniel Carter,on duty 
+I016,Sophia Grant,Bell Tower Plaza,Old Town,Daniel Carter,on duty 
+I017,Henry Walker,Market Gate,Old Town,Daniel Carter,on duty 
+I018,Kevin Brooks,Founders’ Walk,Old Town,Daniel Carter,on duty 
+I019,Matthew Clarke,City Plaza; Grand Avenue,Midtown,Sophie Patel,on duty 
+I020,Chloe Bennett,Liberty Street; Eastwood District,Midtown,Sophie Patel,on duty 
+I021,Samuel Lewis,Museum Row,Midtown,Sophie Patel,on duty 
+I022,Lucas Mitchell,Maple Avenue,Midtown,Sophie Patel,on duty 
+I023,Isabella Price,Civic Center,Midtown,Sophie Patel,on duty 
+I024,Jack Reynolds,Central Park,Midtown,Sophie Patel,on duty 
+I025,William Scott,Meadow Park; Orchard Lane,Greenfields,Sophie Patel,on duty 
+I026,Olivia Jenkins,Greenfield West; Greenfield East,Greenfields,Sophie Patel,on duty 
+I027,Laura Cooper,Village Center; Sunflower Meadow,Greenfields,Sophie Patel,on duty 
+I028,Michael Baker,Riverside Meadows,Greenfields,Sophie Patel,on duty 
+I029,Emma Collins,Old Mill Trail,Greenfields,Sophie Patel,on duty 
+I030,Ethan Price,Maple Grove,Greenfields,Sophie Patel,on duty 
+I031,Chloe Brooks,Willow Creek,Greenfields,Sophie Patel,on duty 
+I032,Noah Kelly,Sports Ground,Greenfields,Sophie Patel,on duty 
+I033,Mia Campbell,Farmers’ Market,Greenfields,Sophie Patel,on duty 
+I034,Daniel Harris,Countryside View,Greenfields,Sophie Patel,on duty 
+I035,James Robinson,Power Station South,South Industrial,Rachel Kim,on duty 
+I036,Sarah Peterson,Cargo Handling Yard,South Industrial,Rachel Kim,on duty 
+I037,David Adams,Oil Storage Facility; Chemical Processing Area,South Industrial,Rachel Kim,on duty 
+I038,Laura Hughes,Port Entry Gate; Port Security Dock,South Industrial,Rachel Kim,on duty 
+I039,Emily Cooper,Tools Manufacturing,South Industrial,Rachel Kim,on duty 
+I040,Ryan Murphy,Production Line A; Production Line B,South Industrial,Rachel Kim,on duty 
+I041,Joseph Clark,Forklift Yard,South Industrial,Rachel Kim,on duty 
+I042,Mia Edwards,Stormwater Plant; Maintenance Workshop,South Industrial,Rachel Kim,on duty 
+I043,Alexander Turner,Container Repair Unit,South Industrial,Rachel Kim,on duty 
+I044,Grace Wilson,Logistics Office,South Industrial,Rachel Kim,on duty 
+I045,Joshua Collins,Scrap Metal Yard,South Industrial,Rachel Kim,on duty 
+I046,Natalie Thompson,Recycling Plant,South Industrial,Rachel Kim,on duty 
+I047,Dylan Scott,Distribution Depot,South Industrial,Rachel Kim,on duty 
+I048,Anna Richardson,Heavy Machinery Bay,South Industrial,Rachel Kim,on duty 
+I049,Justin Reed,Freight Assembly Point,South Industrial,Rachel Kim,on duty 
+I050,Rohit Sharma,Warehouse District,North Industrial,Michael O’Neill,on duty 
+I051,Rebecca Lee,Steelworks Plant,North Industrial,Michael O’Neill,on duty 
+I052,Thomas Walker,Freight Yard,North Industrial,Michael O’Neill,on duty 
+I053,Natalie Gonzalez,Container Terminal,North Industrial,Michael O’Neill,on duty 
+I054,George Campbell,Machinery Row,North Industrial,Michael O’Neill,on duty 
+I055,Amelia Carter,Timber Depot,North Industrial,Michael O’Neill,on duty 
+I056,Jack Dawson,Power Station North,North Industrial,Michael O’Neill,on duty 
+I057,Lily Evans,Gas Refinery Yard,North Industrial,Michael O’Neill,on duty 
+I058,Henry Collins,Cement Yard,North Industrial,Michael O’Neill,on duty 
+I059,Ella Richardson,Foundry Lane,North Industrial,Michael O’Neill,on duty 
+I060,Samuel Bailey,Logistics Hub 1; Logistics Hub 2,North Industrial,Michael O’Neill,on duty 
+I061,Ava Morgan,Industrial Park A; Industrial Park B,North Industrial,Michael O’Neill,on duty 
+I062,Benjamin Murphy,Heavy Equipment Zone,North Industrial,Michael O’Neill,on duty 
+I063,Charlotte King,Loading Dock A; Loading Dock B,North Industrial,Michael O’Neill,on duty 
+I064,Leo Miller,Packaging Plant,North Industrial,Michael O’Neill,on duty 
+I065,Mia Anderson,Engineering Works,North Industrial,Michael O’Neill,on duty 
+I066,James Parker,Assembly Hangar; Bulk Storage Yard,North Industrial,Michael O’Neill,on duty 
+I067,Neha Verma,Railview; Riverpoint Terrace,Eastbank,Thomas Hughes,on duty 
+I068,Sophie Bell,Market Square; Eastbank Docks,Eastbank,Thomas Hughes,on duty 
+I069,Mason Murphy,East Garden,Eastbank,Thomas Hughes,on duty 
+I070,Hannah Cox,Mill Creek,Eastbank,Thomas Hughes,on duty 
+I071,Daniel Foster,Station Road,Eastbank,Thomas Hughes,on duty 
+I072,Grace Morgan,Parkside Boulevard,Eastbank,Thomas Hughes,on duty 
+I073,Oliver Hughes,Oakwood District,Eastbank,Thomas Hughes,on duty 
+I074,Mia West,Pinecrest Park,Eastbank,Thomas Hughes,on duty 
+I075,Liam Lewis,Riverwalk Plaza; Birchwood Path,Eastbank,Thomas Hughes,on duty 
+I076,Charlotte Evans,Maplewood Gardens,Eastbank,Thomas Hughes,on duty 
+I077,Noah Clark,Willowbend,Eastbank,Thomas Hughes,on duty 
+I078,Amelia Wright,Crestview Avenue,Eastbank,Thomas Hughes,on duty 
+I079,Leo Thompson,Lakeside Court,Eastbank,Thomas Hughes,on duty 
+I080,Arjun Mehta,Cedar Park,Eastbank,Thomas Hughes,on duty 

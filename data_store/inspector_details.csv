@@ -1,0 +1,81 @@
+Inspector_ID,Inspector_Name,Supervisor_Name,Zone_Name,Areas_Assigned,Status,CL_Balance,WeeklyOff_Balance,SL_Count
+I001,Alice Johnson,Daniel Carter,Riverside,Riverbend Park,On Duty,1,4,0
+I002,Maria Espinoza,Daniel Carter,Riverside,Marina Bay,On Duty,1,4,0
+I003,Liam Turner,Daniel Carter,Riverside,East Pier,On Duty,1,4,0
+I004,Sarah Blanchard,Daniel Carter,Riverside,Brookside Trail,On Duty,1,4,0
+I005,Priya Kapoor,Daniel Carter,Riverside,Fisherman’s Wharf,On Duty,1,4,0
+I006,James Holloway,Daniel Carter,Riverside,Riverside Gardens,On Duty,1,4,0
+I007,John Matthews,Daniel Carter,Old Town,Old Town Square,On Duty,1,4,0
+I008,Oliver Sanders,Daniel Carter,Old Town,Clocktower Street,On Duty,1,4,0
+I009,Benjamin Scott,Daniel Carter,Old Town,Heritage Park,On Duty,1,4,0
+I010,Victoria Hughes,Daniel Carter,Old Town,Artisan Alley,On Duty,1,4,0
+I011,Ethan Michaels,Daniel Carter,Old Town,St. Mary’s Cathedral,On Duty,1,4,0
+I012,Ava Desai,Daniel Carter,Old Town,Riverwalk Promenade,On Duty,1,4,0
+I013,Emma Williams,Daniel Carter,Old Town,Cobblestone Lane,On Duty,1,4,0
+I014,Ethan Stewart,Daniel Carter,Old Town,Guild Hall Court,On Duty,1,4,0
+I015,Andrew Mitchell,Daniel Carter,Old Town,Vintage Row,On Duty,1,4,0
+I016,Sophia Grant,Daniel Carter,Old Town,Bell Tower Plaza,On Duty,1,4,0
+I017,Henry Walker,Daniel Carter,Old Town,Market Gate,On Duty,1,4,0
+I018,Kevin Brooks,Daniel Carter,Old Town,Founders’ Walk,On Duty,1,4,0
+I019,Matthew Clarke,Sophie Patel,Midtown,City Plaza,On Duty,1,4,0
+I020,Chloe Bennett,Sophie Patel,Midtown,Liberty Street,On Duty,1,4,0
+I021,Samuel Lewis,Sophie Patel,Midtown,Museum Row,On Duty,1,4,0
+I022,Lucas Mitchell,Sophie Patel,Midtown,Maple Avenue,On Duty,1,4,0
+I023,Isabella Price,Sophie Patel,Midtown,Civic Center,On Duty,1,4,0
+I024,Jack Reynolds,Sophie Patel,Midtown,Central Park,On Duty,1,4,0
+I025,William Scott,Sophie Patel,Greenfields,Meadow Park,On Duty,1,4,0
+I026,Olivia Jenkins,Sophie Patel,Greenfields,Greenfield West,On Duty,1,4,0
+I027,Laura Cooper,Sophie Patel,Greenfields,Village Center,On Duty,1,4,0
+I028,Michael Baker,Sophie Patel,Greenfields,Riverside Meadows,On Duty,1,4,0
+I029,Emma Collins,Sophie Patel,Greenfields,Old Mill Trail,On Duty,1,4,0
+I030,Ethan Price,Sophie Patel,Greenfields,Maple Grove,On Duty,1,4,0
+I031,Chloe Brooks,Sophie Patel,Greenfields,Willow Creek,On Duty,1,4,0
+I032,Noah Kelly,Sophie Patel,Greenfields,Sports Ground,On Duty,1,4,0
+I033,Mia Campbell,Sophie Patel,Greenfields,Farmers’ Market,On Duty,1,4,0
+I034,Daniel Harris,Sophie Patel,Greenfields,Countryside View,On Duty,1,4,0
+I035,James Robinson,Rachel Kim,South Industrial,Power Station South,On Duty,1,4,0
+I036,Sarah Peterson,Rachel Kim,South Industrial,Cargo Handling Yard,On Duty,1,4,0
+I037,David Adams,Rachel Kim,South Industrial,Oil Storage Facility,On Duty,1,4,0
+I038,Laura Hughes,Rachel Kim,South Industrial,Port Entry Gate,On Duty,1,4,0
+I039,Emily Cooper,Rachel Kim,South Industrial,Tools Manufacturing,On Duty,1,4,0
+I040,Ryan Murphy,Rachel Kim,South Industrial,Production Line A,On Duty,1,4,0
+I041,Joseph Clark,Rachel Kim,South Industrial,Forklift Yard,On Duty,1,4,0
+I042,Mia Edwards,Rachel Kim,South Industrial,Stormwater Plant,On Duty,1,4,0
+I043,Alexander Turner,Rachel Kim,South Industrial,Container Repair Unit,On Duty,1,4,0
+I044,Grace Wilson,Rachel Kim,South Industrial,Logistics Office,On Duty,1,4,0
+I045,Joshua Collins,Rachel Kim,South Industrial,Scrap Metal Yard,On Duty,1,4,0
+I046,Natalie Thompson,Rachel Kim,South Industrial,Recycling Plant,On Duty,1,4,0
+I047,Dylan Scott,Rachel Kim,South Industrial,Distribution Depot,On Duty,1,4,0
+I048,Anna Richardson,Rachel Kim,South Industrial,Heavy Machinery Bay,On Duty,1,4,0
+I049,Justin Reed,Rachel Kim,South Industrial,Freight Assembly Point,On Duty,1,4,0
+I050,Rohit Sharma,Michael O’Neill,North Industrial,Warehouse District,On Duty,1,4,0
+I051,Rebecca Lee,Michael O’Neill,North Industrial,Steelworks Plant,On Duty,1,4,0
+I052,Thomas Walker,Michael O’Neill,North Industrial,Freight Yard,On Duty,1,4,0
+I053,Natalie Gonzalez,Michael O’Neill,North Industrial,Container Terminal,On Duty,1,4,0
+I054,George Campbell,Michael O’Neill,North Industrial,Machinery Row,On Duty,1,4,0
+I055,Amelia Carter,Michael O’Neill,North Industrial,Timber Depot,On Duty,1,4,0
+I056,Jack Dawson,Michael O’Neill,North Industrial,Power Station North,On Duty,1,4,0
+I057,Lily Evans,Michael O’Neill,North Industrial,Gas Refinery Yard,On Duty,1,4,0
+I058,Henry Collins,Michael O’Neill,North Industrial,Cement Yard,On Duty,1,4,0
+I059,Ella Richardson,Michael O’Neill,North Industrial,Foundry Lane,On Duty,1,4,0
+I060,Samuel Bailey,Michael O’Neill,North Industrial,Logistics Hub 1,On Duty,1,4,0
+I061,Ava Morgan,Michael O’Neill,North Industrial,Industrial Park A,On Duty,1,4,0
+I062,Benjamin Murphy,Michael O’Neill,North Industrial,Heavy Equipment Zone,On Duty,1,4,0
+I063,Charlotte King,Michael O’Neill,North Industrial,Loading Dock A,On Duty,1,4,0
+I064,Leo Miller,Michael O’Neill,North Industrial,Packaging Plant,On Duty,1,4,0
+I065,Mia Anderson,Michael O’Neill,North Industrial,Engineering Works,On Duty,1,4,0
+I066,James Parker,Michael O’Neill,North Industrial,Bulk Storage Yard,On Duty,1,4,0
+I067,Neha Verma,Thomas Hughes,Eastbank,Railview,On Duty,1,4,0
+I068,Sophie Bell,Thomas Hughes,Eastbank,Market Square,On Duty,1,4,0
+I069,Mason Murphy,Thomas Hughes,Eastbank,East Garden,On Duty,1,4,0
+I070,Hannah Cox,Thomas Hughes,Eastbank,Mill Creek,On Duty,1,4,0
+I071,Daniel Foster,Thomas Hughes,Eastbank,Station Road,On Duty,1,4,0
+I072,Grace Morgan,Thomas Hughes,Eastbank,Parkside Boulevard,On Duty,1,4,0
+I073,Oliver Hughes,Thomas Hughes,Eastbank,Oakwood District,On Duty,1,4,0
+I074,Mia West,Thomas Hughes,Eastbank,Pinecrest Park,On Duty,1,4,0
+I075,Liam Lewis,Thomas Hughes,Eastbank,Riverwalk Plaza,On Duty,1,4,0
+I076,Charlotte Evans,Thomas Hughes,Eastbank,Maplewood Gardens,On Duty,1,4,0
+I077,Noah Clark,Thomas Hughes,Eastbank,Willowbend,On Duty,1,4,0
+I078,Amelia Wright,Thomas Hughes,Eastbank,Crestview Avenue,On Duty,1,4,0
+I079,Leo Thompson,Thomas Hughes,Eastbank,Lakeside Court,On Duty,1,4,0
+I080,Arjun Mehta,Thomas Hughes,Eastbank,Cedar Park,On Duty,1,4,0

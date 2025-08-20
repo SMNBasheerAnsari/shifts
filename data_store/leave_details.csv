@@ -1,0 +1,14 @@
+Leave_ID,Emp_ID,Emp_Name,Leave_reasons,Leave_star_date,Leave_end_date,Leave_status
+L001,I002,Maria Espinoza,Casual,8/19/2025,8/19/2025,Approved
+L002,I033,Mia Campbell,Weekly,8/19/2025,8/19/2025,Approved
+L003,I005,Priya Kapoor,Casual,8/19/2025,8/19/2025,Approved
+L004,I010,Victoria Hughes,Weekly,8/19/2025,8/19/2025,Approved
+L005,I025,William Scott,Casual,8/19/2025,8/19/2025,Approved
+L006,I032,Noah Kelly,Weekly,8/19/2025,8/19/2025,Approved
+L007,I040,Ryan Murphy,Casual,8/19/2025,8/19/2025,Approved
+L008,I055,Amelia Carter,Casual,8/19/2025,8/19/2025,Approved
+L009,I060,Samuel Bailey,Weekly,8/19/2025,8/19/2025,Approved
+L010,I066,James Parker,Sick,8/19/2025,8/20/2025,Approved
+L011,I070,Hannah Cox,Casual,8/19/2025,8/19/2025,Approved
+L012,I075,Liam Lewis,Casual,8/19/2025,8/19/2025,Approved
+L013,I080,Arjun Mehta,Weekly,8/19/2025,8/19/2025,Approved

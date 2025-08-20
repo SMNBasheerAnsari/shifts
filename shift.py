@@ -123,3 +123,8 @@ btn_exit = tk.Button(root, text="Exit", command=root.quit, bg="red", fg="white",
 btn_exit.pack(pady=10)
 
 root.mainloop()
+
+if __name__ == "__main__":
+    # Initialize GUI and start mainloop here
+    root.mainloop()
+    
